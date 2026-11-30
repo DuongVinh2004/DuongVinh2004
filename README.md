@@ -12,7 +12,7 @@ I design and build retrieval-augmented and agentic software end to end: interfac
 <a href="https://github.com/DuongVinh2004/Campus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flagship-dark.svg"><img src="assets/flagship-light.svg" alt="Campus 24/7 — flagship project. Academic assistant and campus-services platform grounded in public university sources: cited answers, LangGraph agent with human confirmation, requests, timetable, rooms and learning materials, evaluation gates in CI." width="100%"></picture></a>
 
 <p>
-<a href="https://github.com/DuongVinh2004/VinOps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vinops-dark.svg"><img src="assets/card-vinops-light.svg" alt="VinOps — Common Data Environment for infrastructure delivery" width="49%"></picture></a>
+<a href="https://github.com/DuongVinh2004/RevPilot-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-revpilot-dark.svg"><img src="assets/card-revpilot-light.svg" alt="RevPilot AI — revenue-operations intelligence with human-approved remediation" width="49%"></picture></a>
 <a href="https://github.com/DuongVinh2004/ai-interview-practice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-interview-dark.svg"><img src="assets/card-interview-light.svg" alt="AI Interview Practice — technical interview simulator: voice, live coding, system design" width="49%"></picture></a>
 </p>
 
