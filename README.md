@@ -1,41 +1,38 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Duong Vinh — Software engineer building AI systems that cite their sources: RAG, agents and the platforms around them." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" alt="Dương Xuân Vinh (Duong Xuan Vinh) — Software engineer. Engineering source-grounded AI: retrieval, agents and the platforms they run on." width="100%">
 </picture>
 
 <br>
 
-I build retrieval-augmented and agentic applications end to end — web client, API, database and the evaluation harness that keeps them honest. My rule of thumb: **the model proposes, deterministic code decides.** Anything with side effects goes through authorization, preview, confirmation and an audit trail.
+I design and build retrieval-augmented and agentic software end to end: interface, API, data layer, and the evaluation harness that measures it. One principle runs through all of it — **the model proposes; deterministic code validates, authorizes and executes.** Every action with side effects passes through authorization, preview, explicit confirmation and an audit record.
 
 ## Selected work
 
+<a href="https://github.com/DuongVinh2004/Campus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flagship-dark.svg"><img src="assets/flagship-light.svg" alt="Campus 24/7 — flagship project. Academic assistant and campus-services platform grounded in public university sources: cited answers, LangGraph agent with human confirmation, requests, timetable, rooms and learning materials, evaluation gates in CI." width="100%"></picture></a>
+
 <p>
-<a href="https://github.com/DuongVinh2004/Campus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-campus-dark.svg"><img src="assets/card-campus-light.svg" alt="Campus 24/7 — source-grounded academic assistant and campus-services platform" width="49%"></picture></a>
-<a href="https://github.com/DuongVinh2004/VinOps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vinops-dark.svg"><img src="assets/card-vinops-light.svg" alt="VinOps — Common Data Environment for infrastructure projects" width="49%"></picture></a>
+<a href="https://github.com/DuongVinh2004/VinOps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vinops-dark.svg"><img src="assets/card-vinops-light.svg" alt="VinOps — Common Data Environment for infrastructure delivery" width="49%"></picture></a>
+<a href="https://github.com/DuongVinh2004/RevPilot-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-revpilot-dark.svg"><img src="assets/card-revpilot-light.svg" alt="RevPilot AI — revenue-operations intelligence with human-approved remediation" width="49%"></picture></a>
 </p>
 
 <p>
-<a href="https://github.com/DuongVinh2004/RevPilot-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-revpilot-dark.svg"><img src="assets/card-revpilot-light.svg" alt="RevPilot AI — revenue intelligence with human-approved execution" width="49%"></picture></a>
-<a href="https://github.com/DuongVinh2004/ai-interview-practice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-interview-dark.svg"><img src="assets/card-interview-light.svg" alt="AI Interview Practice — voice, coding and system-design interview simulator" width="49%"></picture></a>
-</p>
-
-<p>
+<a href="https://github.com/DuongVinh2004/ai-interview-practice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-interview-dark.svg"><img src="assets/card-interview-light.svg" alt="AI Interview Practice — technical interview simulator: voice, live coding, system design" width="49%"></picture></a>
 <a href="https://github.com/DuongVinh2004/rag-stack-monorepo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ragstack-dark.svg"><img src="assets/card-ragstack-light.svg" alt="RAG Stack — knowledge-base and support-copilot backend" width="49%"></picture></a>
-<a href="https://github.com/DuongVinh2004/RestaurantPOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-restaurantpos-dark.svg"><img src="assets/card-restaurantpos-light.svg" alt="RestaurantPOS — reservations, POS, checkout and inventory" width="49%"></picture></a>
 </p>
 
-Also: [AppTrainTicket](https://github.com/DuongVinh2004/App-Ticket-Train) — Android + Django REST train booking · [ProShop Cloud Capstone](https://github.com/DuongVinh2004/proshop-cloud-capstone) — MERN on Docker with Prometheus/Grafana observability · [RestaurantPOS demo](https://restaurantpos-xi.vercel.app)
+**Also** — [RestaurantPOS](https://github.com/DuongVinh2004/RestaurantPOS), a restaurant operations suite on Laravel and MySQL ([live demo](https://restaurantpos-xi.vercel.app)) · [AppTrainTicket](https://github.com/DuongVinh2004/App-Ticket-Train), rail booking on Android and Django REST with row-level seat locking · [ProShop Cloud Capstone](https://github.com/DuongVinh2004/proshop-cloud-capstone), a MERN storefront on Docker with Prometheus, Loki and Grafana observability
 
-## How I work
-
-- **Grounded or silent.** Assistants answer from approved sources, show citations, and refuse when evidence is missing.
-- **Humans approve consequences.** Preview → confirm → idempotent execution → audit record for every action with side effects.
-- **Contracts first.** OpenAPI and JSON Schema describe the system; contract and architecture tests keep the code aligned.
-- **Evidence over claims.** Evaluation sets and regression gates in CI back every quality statement.
-
-## Stack
+## Engineering principles
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" alt="Tech stack — Languages: Python, TypeScript, JavaScript, Java, PHP. Back end: FastAPI, NestJS, Laravel, Django, Prisma. Front end and mobile: Next.js, React, Tailwind, Vite, Android. AI and data: LangGraph, PostgreSQL with pgvector, MySQL, MongoDB, Redis. Infrastructure: Docker, GitHub Actions, AWS, Terraform, Nginx, Grafana." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg">
+  <img src="assets/principles-light.svg" alt="Engineering principles. Grounded or silent: answers come from approved sources, with citations, or the assistant declines. Humans own consequences: preview, explicit confirmation, idempotent execution and an audit record for every side effect. Contracts before code: OpenAPI and JSON Schema define interfaces; contract and architecture tests enforce them. Evidence over assertion: quality claims rest on evaluation sets and regression gates that run in CI." width="100%">
+</picture>
+
+## Toolkit
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg">
+  <img src="assets/toolkit-light.svg" alt="Toolkit — Python, TypeScript, FastAPI, NestJS, Next.js, React, LangGraph, PostgreSQL, Tailwind CSS, Prisma, JavaScript, Docker, Redis, Laravel, Django, MySQL, MongoDB, GitHub Actions, Terraform, AWS, Nginx, Grafana, Android, Java, PHP." width="100%">
 </picture>
