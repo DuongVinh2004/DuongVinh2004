@@ -26,10 +26,10 @@
 </style>
 <g clip-path="url(#frame)">
   <rect width="600" height="300" fill="#0f141d"/>
-  <g filter="url(#blur)" opacity="0.32"><circle class="gl" cx="560" cy="20" r="140" fill="#2563eb"/></g>
+  <g filter="url(#blur)" opacity="0.32"><circle class="gl" cx="560" cy="300" r="140" fill="#0891b2"/></g>
   <rect width="600" height="3" fill="url(#accent)" opacity=".9"/>
   <g class="in">
-    <text x="36" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="url(#accent)">05</text>
+    <text x="36" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="url(#accent)">04</text>
     <text x="64" y="58" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="1.6" fill="#9aa4b2">BACKEND · KNOWLEDGE COPILOT</text>
     <text x="34" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="32" font-weight="750" letter-spacing="-0.8" fill="#eef2f8">RAG Stack</text>
     <g transform="translate(538,34)"><rect width="30" height="30" rx="15" fill="#141a25" stroke="#2f3a4b"/>

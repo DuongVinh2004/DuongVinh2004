@@ -13,15 +13,15 @@ I design and build retrieval-augmented and agentic software end to end: interfac
 
 <p>
 <a href="https://github.com/DuongVinh2004/VinOps"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vinops-dark.svg"><img src="assets/card-vinops-light.svg" alt="VinOps — Common Data Environment for infrastructure delivery" width="49%"></picture></a>
-<a href="https://github.com/DuongVinh2004/RevPilot-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-revpilot-dark.svg"><img src="assets/card-revpilot-light.svg" alt="RevPilot AI — revenue-operations intelligence with human-approved remediation" width="49%"></picture></a>
+<a href="https://github.com/DuongVinh2004/ai-interview-practice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-interview-dark.svg"><img src="assets/card-interview-light.svg" alt="AI Interview Practice — technical interview simulator: voice, live coding, system design" width="49%"></picture></a>
 </p>
 
 <p>
-<a href="https://github.com/DuongVinh2004/ai-interview-practice"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-interview-dark.svg"><img src="assets/card-interview-light.svg" alt="AI Interview Practice — technical interview simulator: voice, live coding, system design" width="49%"></picture></a>
 <a href="https://github.com/DuongVinh2004/rag-stack-monorepo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ragstack-dark.svg"><img src="assets/card-ragstack-light.svg" alt="RAG Stack — knowledge-base and support-copilot backend" width="49%"></picture></a>
+<a href="https://github.com/DuongVinh2004/RestaurantPOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-restaurantpos-dark.svg"><img src="assets/card-restaurantpos-light.svg" alt="RestaurantPOS — restaurant operations suite: reservations, POS, checkout, cashier shifts, inventory" width="49%"></picture></a>
 </p>
 
-**Also** — [RestaurantPOS](https://github.com/DuongVinh2004/RestaurantPOS), a restaurant operations suite on Laravel and MySQL ([live demo](https://restaurantpos-xi.vercel.app)) · [AppTrainTicket](https://github.com/DuongVinh2004/App-Ticket-Train), rail booking on Android and Django REST with row-level seat locking · [ProShop Cloud Capstone](https://github.com/DuongVinh2004/proshop-cloud-capstone), a MERN storefront on Docker with Prometheus, Loki and Grafana observability
+**Also** — [RestaurantPOS live demo](https://restaurantpos-xi.vercel.app) · [AppTrainTicket](https://github.com/DuongVinh2004/App-Ticket-Train), rail booking on Android and Django REST with row-level seat locking · [ProShop Cloud Capstone](https://github.com/DuongVinh2004/proshop-cloud-capstone), a MERN storefront on Docker with Prometheus, Loki and Grafana observability
 
 ## Engineering principles
 
